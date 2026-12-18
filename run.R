@@ -17,6 +17,12 @@ parser$add_argument("--name", dest="name", type="character", required=TRUE,
 # Example:
 # parser$add_argument("--input", dest="input", type="character", help="Input file")
 
+# Parameters
+parser$add_argument("--sim_id", dest = "sim_id", type = "integer", required = TRUE)
+parser$add_argument("--variant", dest = "variant", type = "character",
+                    choices = c("perturbed", "control"), required = TRUE)
+parser$add_argument("--data_dir", dest = "data_dir", type = "character", required = TRUE)
+
 args <- parser$parse_args()
 
 cat("Output directory:", args$output_dir, "\n")
