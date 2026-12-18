@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this module in your publication, please cite as below."
+type: software
+title: "Data"
+abstract: |
+  A module created with OmniBenchmark for computational benchmarking.
+authors:
+  - family-names: "Josephine"
+    given-names: ""
+    email: "jschertler@ethz.ch"
+date-released: "2026-12-18"
+version: "1.0.0"
+license: GPL-3.0-or-later
+url: "https://github.com/CHANGE_ME/data"
+repository-code: "https://github.com/CHANGE_ME/data"
+keywords:
+  - bioinformatics
+  - computational-biology
+  - benchmark
+  - omnibenchmark
+  - module
+references:
+  - title: "Original implementation"
+    authors:
+      - family-names: "Josephine"
+        given-names: ""
+    type: software
+    url: "https://github.com/CHANGE_ME/data"
